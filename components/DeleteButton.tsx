@@ -1,4 +1,4 @@
-import { deleteUser, removeUser } from "@/utils/actions";
+import {  removeUser } from "@/utils/actions";
 
 import React from "react";
 
